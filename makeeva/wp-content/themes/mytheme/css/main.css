@@ -1,0 +1,105 @@
+body {
+  background: aliceblue;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+a {
+  color: #2a5db0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+  color: #1e3556;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 5px;
+  font-size: 18px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.header_logo {
+  margin-bottom: 20px;
+  border: black 2px solid;
+  border-radius: 12px;
+  margin-left: 30px;
+}
+
+.header_section {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content,
+.categories {
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px #e3e3e350;
+}
+
+.categories_title {
+  font-size: 18px;
+}
+
+.footer_section {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px #e3e3e350;
+}
+
+.footer_copyright {
+  margin-top: 30px;
+}
+
+.main_page {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px #e3e3e350;
+}
+
+.main_post {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px #e3e3e350;
+}
